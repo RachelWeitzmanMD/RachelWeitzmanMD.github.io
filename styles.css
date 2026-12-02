@@ -148,9 +148,9 @@ a {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 58% top;
-    transform: scale(1.14);
-    transform-origin: 58% top;
+    object-position: 50% top;
+    transform: scale(1.06);
+    transform-origin: 50% top;
 }
 
 .portrait-caption {
